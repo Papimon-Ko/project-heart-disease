@@ -1,8 +1,8 @@
-# 🩺 End-to-End Heart Disease Classification Project
+# End-to-End Heart Disease Classification Project
 
 This project aims to build and refine a classification model to predict which patients are likely to have heart disease using the UCI Cleveland Heart Disease Dataset.
 
-## 🛠️ Tools and Libraries Used
+## Tools and Libraries Used
 
 * **Language:** Python
 * **Core Libraries:** Pandas, NumPy, Matplotlib, Seaborn
@@ -10,7 +10,7 @@ This project aims to build and refine a classification model to predict which pa
 * **Techniques:** `train_test_split`, `GridSearchCV`, `RandomizedSearchCV`, `cross_val_score`
 
 ---
-## 📊 Exploratory Data Analysis (EDA)
+## Exploratory Data Analysis (EDA)
 
 Based on the initial dataset analysis, Key conclusions were as follows:
 
@@ -39,7 +39,7 @@ Based on the initial dataset analysis, Key conclusions were as follows:
 
 ---
 
-## 🧠 Model Construction and Tuning
+## Model Construction and Tuning
 
 ### 1. Initial Model Results
 
@@ -62,7 +62,7 @@ The model that performed best in the initial run was **Logistic Regression** and
 * **Random Forest:** After tuning with The accuracy of Randomized Search CV increased to **86.89%**.
 * **Logistic Regression (GridSearchCV):** Uses the Grid Search technique to find the best value of `C` (`log_reg_grid = {"C":np.logspace(-4,4,30), "solver":["liblinear"]}`).
 
-**🎯 Best result:**
+**Best result:**
 
 **Logistic Regression** model after optimization with `GridSearchCV` yielded the best results.
 
@@ -71,7 +71,7 @@ The model that performed best in the initial run was **Logistic Regression** and
 | **Accuracy Score** | **90.16%** (when using `cross_val_score` on the entire dataset) |
 | Best C Value | `0.20433597178569418` |
 
-## 🚀 Summary and Next Steps
+## Summary and Next Steps
 
 The modified **Logistic Regression** model was the most effective for classifying this type of heart disease, with an accuracy score of over **90%**.
 
